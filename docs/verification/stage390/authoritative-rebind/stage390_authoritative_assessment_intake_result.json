@@ -1,0 +1,44 @@
+{
+  "assessment_outcome": null,
+  "authoritative_stage389": {
+    "critical_failure_count": 0,
+    "dual_timestamp_verified": true,
+    "external_proof_state_sha256": "34310d9e9b532c53b7033e01f9e244fb1415fbe80239d3d7350ae68df9a11555",
+    "finalization_manifest_sha256": "98c7b2b3323260d165de9441ad473b20f1155b9c9e8b3f3c9481725f0d2bb172",
+    "opentimestamps_evidence_sha256": "53f1a2dd950407fd7a7bbcb31cd0f6456c6f5a91cbc19bb6212afc05ad577604",
+    "opentimestamps_verified": true,
+    "required_verified_proof_count": 2,
+    "reverification_result_sha256": "5ea51ee8f0685ad585c6be435569fb9e46d6ade89b5da93afac31a73a08ac2b2",
+    "rfc3161_verified": true,
+    "source_commit": "43ca0aeff9498953ef32141a8016b1c9b21b0e71",
+    "verified_proof_count": 2
+  },
+  "critical_failure_count": 0,
+  "decision": "third_party_assessment_ready",
+  "downstream": {
+    "stage391_reverification_required": true
+  },
+  "entire_system_quantum_safe": false,
+  "external_assessment_completed": false,
+  "failures": [],
+  "formal_certification": false,
+  "independent_reproduction_completed": false,
+  "pipeline_completed": false,
+  "rebind": {
+    "authoritative_submission_schema_sha256": "63ba137ba312b6a6439616446143920ad24f4445b61897736b55273ef98fd405",
+    "authoritative_upstream_binding_sha256": "fef7c5ae5b572bbca125d855ae044aac38c5b8762dd1661a00cb1b30ce3fa7d1",
+    "historical_stage390_preserved": true,
+    "historical_stage390_rewritten": false,
+    "stage390_reverification_completed": true
+  },
+  "schema": "qsp.stage390.authoritative-assessment-intake-result.v1",
+  "source_stage": 389,
+  "stage": 390,
+  "stage389_dual_timestamp_verified": true,
+  "stage390_base_commit": "3d9421967c407fd965d2bdfa25b413ff1c99710a",
+  "submission_present": false,
+  "system_wide_formal_acceptance": false,
+  "system_wide_public_release_allowed": false,
+  "upstream_binding_verified": true,
+  "verification_status": "ready"
+}

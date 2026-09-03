@@ -1,0 +1,44 @@
+{
+  "base_stage389_commit": "6bfb8a5590b02ce3fd50cd4a2993e842487f5cb2",
+  "decision": "authoritative_independent_assessment_package_dual_timestamp_verified",
+  "dual_timestamp_verified": true,
+  "historical_append_only_chain": {
+    "historical_files_modified": false,
+    "initial_0of2_result_sha256": "c6c003acf225acab5e8ca243d62d64ab35491ee75c2713996500784971fd7a00",
+    "initial_0of2_state_sha256": "d8b521da79d494a9bf3c8f3595815bef5328c48fcd928d18bb7ffb550fe17411",
+    "intermediate_1of2_result_sha256": "2e64dbbe8540c47d285bc30b0d77632c192ecc33e7b81f22051ce9a1bdcb4c0a",
+    "intermediate_1of2_state_sha256": "c1f552de2af78e868b5d189dad89708e9d3afd5b8beb2012fbb7bdb07793f319"
+  },
+  "manifest_type": "append_only_authoritative_dual_timestamp_2of2_finalization",
+  "next_action": "stage390_authoritative_rebind_and_reverification",
+  "non_guarantees": {
+    "entire_system_quantum_safe": false,
+    "external_assessment_completed": false,
+    "formal_certification": false,
+    "pipeline_completed": false,
+    "system_wide_formal_acceptance": false,
+    "system_wide_public_release_allowed": false
+  },
+  "private_evidence_binding": {
+    "private_2of2_manifest_sha256": "f49022f5ae170baab22fc79c18a861f5f3111a0d572baff91ec640b11d23351b",
+    "private_2of2_summary_sha256": "6f9910ffebb19af47e2f68aa36d3fa2db6d4eddc88f98c928d6ffa956eec0c1e",
+    "raw_evidence_public": false
+  },
+  "public_evidence": {
+    "external_proof_state_2of2_sha256": "34310d9e9b532c53b7033e01f9e244fb1415fbe80239d3d7350ae68df9a11555",
+    "opentimestamps_verified_evidence_2of2_sha256": "53f1a2dd950407fd7a7bbcb31cd0f6456c6f5a91cbc19bb6212afc05ad577604",
+    "reverification_result_2of2_sha256": "5ea51ee8f0685ad585c6be435569fb9e46d6ade89b5da93afac31a73a08ac2b2",
+    "rfc3161_evidence_sha256": "40683a37da96a4b6b0d63beeba395ae98d29b54d5dc5c1b67e1a228e13b6fa21"
+  },
+  "publication_boundary": {
+    "metadata_publication_allowed": true,
+    "raw_opentimestamps_proof_public": false,
+    "raw_rfc3161_response_public": false
+  },
+  "required_verified_proof_count": 2,
+  "schema_version": "1.0",
+  "stage": 389,
+  "stage388_canonical_package_sha256": "8cf559f9e9f4d445ea14986c62926cda5f5633fc8b1dad82394753066ce9df6e",
+  "timestamp_subject_sha256": "b792d3d6a173fe8b460bc525643d3b3d222df05753b36189582ab3db2951e2cc",
+  "verified_proof_count": 2
+}

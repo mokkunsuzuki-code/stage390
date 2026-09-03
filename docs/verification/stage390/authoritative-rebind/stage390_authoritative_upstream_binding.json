@@ -1,0 +1,42 @@
+{
+  "authoritative_binding": {
+    "critical_failure_count": 0,
+    "decision": "authoritative_independent_assessment_package_dual_timestamp_verified",
+    "dual_timestamp_verified": true,
+    "opentimestamps_verified": true,
+    "required_verified_proof_count": 2,
+    "rfc3161_verified": true,
+    "source_commit": "43ca0aeff9498953ef32141a8016b1c9b21b0e71",
+    "source_tree": "9c760501f7f76abb9a0fcb116e82ed1b3d8cbfd2",
+    "stage389_external_proof_state_sha256": "34310d9e9b532c53b7033e01f9e244fb1415fbe80239d3d7350ae68df9a11555",
+    "stage389_finalization_manifest_sha256": "98c7b2b3323260d165de9441ad473b20f1155b9c9e8b3f3c9481725f0d2bb172",
+    "stage389_opentimestamps_evidence_sha256": "53f1a2dd950407fd7a7bbcb31cd0f6456c6f5a91cbc19bb6212afc05ad577604",
+    "stage389_reverification_result_sha256": "5ea51ee8f0685ad585c6be435569fb9e46d6ade89b5da93afac31a73a08ac2b2",
+    "verified_proof_count": 2
+  },
+  "historical_binding": {
+    "preserved": true,
+    "rewritten": false,
+    "source_commit": "65c881d6c4a27cc9d49726c998b2fc96de48b117",
+    "stage389_dual_timestamp_verified": false,
+    "stage389_result_sha256": "3a8815593fd4b570b881e39806c57e32f11d7aec7f544e30481021167b2667c4"
+  },
+  "publication_boundary": {
+    "metadata_only": true,
+    "private_material_public": false,
+    "raw_opentimestamps_proof_public": false,
+    "raw_rfc3161_response_public": false
+  },
+  "rebind": {
+    "historical_stage389_binding_preserved": true,
+    "historical_stage390_preserved": true,
+    "new_stage389_authority_bound": true,
+    "new_timestamp_proof_generated": false,
+    "upstream_binding_verified": true,
+    "upstream_evidence_read_only": true
+  },
+  "schema": "qsp.stage390.authoritative-upstream-binding.v1",
+  "source_stage": 389,
+  "stage": 390,
+  "stage390_base_commit": "3d9421967c407fd965d2bdfa25b413ff1c99710a"
+}

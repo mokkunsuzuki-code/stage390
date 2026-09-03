@@ -1,0 +1,72 @@
+{
+  "assessment": {
+    "allowed_outcomes": [
+      "agreement",
+      "disagreement",
+      "incomplete"
+    ],
+    "required_fields": [
+      "outcome",
+      "findings"
+    ]
+  },
+  "assessor": {
+    "independence_declared_required_value": true,
+    "required_fields": [
+      "assessor_id",
+      "independence_declared"
+    ]
+  },
+  "environment": {
+    "required_fields": [
+      "os",
+      "architecture",
+      "python_version",
+      "openssl_version"
+    ]
+  },
+  "forbidden_self_assertions": [
+    "external_assessment_completed",
+    "formal_certification",
+    "system_wide_formal_acceptance",
+    "entire_system_quantum_safe",
+    "stage389_dual_timestamp_verified"
+  ],
+  "reproduction": {
+    "required_fields": [
+      "reproduction_completed",
+      "deterministic_result_obtained",
+      "reference_result_compared",
+      "critical_mismatch_count"
+    ]
+  },
+  "required_fields": [
+    "schema",
+    "stage",
+    "assessor",
+    "environment",
+    "upstream_binding",
+    "reproduction",
+    "assessment"
+  ],
+  "schema": "qsp.stage390.authoritative-assessment-submission-schema.v1",
+  "stage": 390,
+  "submission_type": "independent_third_party_assessment",
+  "upstream_binding": {
+    "expected_stage389_commit": "43ca0aeff9498953ef32141a8016b1c9b21b0e71",
+    "expected_stage389_dual_timestamp_verified": true,
+    "expected_stage389_external_proof_state_sha256": "34310d9e9b532c53b7033e01f9e244fb1415fbe80239d3d7350ae68df9a11555",
+    "expected_stage389_finalization_manifest_sha256": "98c7b2b3323260d165de9441ad473b20f1155b9c9e8b3f3c9481725f0d2bb172",
+    "expected_stage389_opentimestamps_evidence_sha256": "53f1a2dd950407fd7a7bbcb31cd0f6456c6f5a91cbc19bb6212afc05ad577604",
+    "expected_stage389_required_verified_proof_count": 2,
+    "expected_stage389_result_sha256": "5ea51ee8f0685ad585c6be435569fb9e46d6ade89b5da93afac31a73a08ac2b2",
+    "expected_stage389_verified_proof_count": 2,
+    "required_fields": [
+      "stage389_commit",
+      "stage389_finalization_manifest_sha256",
+      "stage389_external_proof_state_sha256",
+      "stage389_result_sha256",
+      "stage389_opentimestamps_evidence_sha256"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "authoritative_target": {
+    "stage388_authoritative_result_sha256": "b85fa9900b06f19a72c5b125ae86967284e330c5e59328d5fa82a6038949bd51",
+    "stage388_canonical_package_sha256": "8cf559f9e9f4d445ea14986c62926cda5f5633fc8b1dad82394753066ce9df6e",
+    "stage388_manifest_sha256": "b792d3d6a173fe8b460bc525643d3b3d222df05753b36189582ab3db2951e2cc"
+  },
+  "bitcoin": {
+    "block_hash": "000000000000000000023ba4b5ac37764892a59d28dd2b37e99ff8738175c0ab",
+    "block_height": 965029,
+    "local_bitcoin_core_verification": true,
+    "merkle_root": "95ff6c6fc1c382622ffee0a0420d9c8bbda4bb001162ca52d58bdedab2d9ab15",
+    "network": "main"
+  },
+  "checks": {
+    "bitcoin_block_header_verified": true,
+    "dual_timestamp_verified": true,
+    "historical_0of2_preserved": true,
+    "historical_1of2_preserved": true,
+    "opentimestamps_verified": true,
+    "raw_timestamp_proofs_remain_private": true,
+    "required_verified_proof_count_is_two": true,
+    "rfc3161_verified": true,
+    "stage388_target_binding_verified": true,
+    "verified_proof_count_is_two": true
+  },
+  "critical_failure_count": 0,
+  "decision": "authoritative_independent_assessment_package_dual_timestamp_verified",
+  "downstream": {
+    "stage390_modified": false,
+    "stage390_reverification_required": true
+  },
+  "dual_timestamp_verified": true,
+  "external_proof_state_sha256": "34310d9e9b532c53b7033e01f9e244fb1415fbe80239d3d7350ae68df9a11555",
+  "limitations": {
+    "entire_system_quantum_safe": false,
+    "external_assessment_completed": false,
+    "formal_certification": false,
+    "pipeline_completed": false,
+    "system_wide_formal_acceptance": false,
+    "system_wide_public_release_allowed": false
+  },
+  "opentimestamps": {
+    "completed_proof_sha256": "ed05b842cffbdc165bbd0cdfd285b83f254c96589b37fd017dfb5d5cbf148ea1",
+    "raw_proof_public": false,
+    "timestamp_complete": true,
+    "verification_exit_code": 0,
+    "verification_output_sha256": "fd128e2c00f99cea79aa5b5cac0fc2a026a3f60545b200cc8dd541155afe6542",
+    "verified": true
+  },
+  "required_verified_proof_count": 2,
+  "rfc3161": {
+    "raw_response_public": false,
+    "raw_response_sha256": "f447a805880b3e9163ac5ad248775808c43456113faac14790353712f4ea6923",
+    "verification_exit_code": 0,
+    "verification_output_sha256": "154916425005f4de9de4ea47210d108ee95e06819655eaf2787385e1b96455f7",
+    "verified": true
+  },
+  "schema_version": "1.0",
+  "stage": 389,
+  "verification_status": "verified",
+  "verified_proof_count": 2
+}
