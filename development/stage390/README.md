@@ -1,3 +1,29 @@
+<!-- QSP_AUTHORITATIVE_CURRENT_STATUS_NOTICE_START -->
+
+> [!IMPORTANT]
+> **Authoritative current Stage389 timestamp status**
+>
+> The authoritative Stage389 2-of-2 finalization is complete:
+>
+> - `decision = authoritative_independent_assessment_package_dual_timestamp_verified`
+> - `dual_timestamp_verified = true`
+> - `verified_proof_count = 2`
+> - `rfc3161_verified = true`
+> - `opentimestamps_verified = true`
+> - `bitcoin_block_header_attestation_present = true`
+> - `timestamp_complete = true`
+>
+> Any later text in this README that says `dual_timestamp_pending`,
+> `opentimestamps_verified = false`, or equivalent is retained only as an
+> **append-only historical snapshot**. It MUST NOT be interpreted as the
+> current authoritative Stage389 state.
+
+> Authoritative lineage source: `development/stage390/authoritative-rebind/stage390_authoritative_upstream_binding.json`
+
+> Stage390 preserves the earlier pending Stage389 binding as historical evidence while separately binding the newer authoritative 2-of-2 Stage389 state.
+
+<!-- QSP_AUTHORITATIVE_CURRENT_STATUS_NOTICE_END -->
+
 # Stage390 — Independent Third-Party Reproduction & Assessment Intake Gate
 
 日本語:
